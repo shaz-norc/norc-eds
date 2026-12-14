@@ -1,0 +1,14 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "commerce-app-webhooks",
+  "path": "plugins/commerce/app-management/skills/commerce-app-webhooks",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:21.000Z",
+  "files": [
+    "SKILL.md",
+    "assets/webhooks-config.ts",
+    "evals/evals.json"
+  ]
+}

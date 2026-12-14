@@ -1,0 +1,14 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "cja-segment-performance-comparator",
+  "path": "plugins/adobe-cja/skills/cja-segment-performance-comparator",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:58.000Z",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "template.html"
+  ]
+}

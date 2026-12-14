@@ -1,0 +1,17 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "cja-dimension-analysis",
+  "path": "plugins/adobe-cja/skills/cja-dimension-analysis",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:58.000Z",
+  "files": [
+    "CHANGELOG.md",
+    "SKILL.md",
+    "evals/evals.json",
+    "scripts/analysis_report_gen.py",
+    "scripts/cja_dimension_analysis.py",
+    "template.html"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "migrate-header",
+  "path": "plugins/aem/edge-delivery-services/skills/migrate-header",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:28.000Z",
+  "files": [
+    ".releaserc.json",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "assets/header/header.css",
+    "assets/header/header.js",
+    "assets/tabs/tabs.css",
+    "assets/tabs/tabs.js",
+    "package.json",
+    "references/eds-header.md",
+    "references/ladder.md",
+    "references/panel-kinds.md",
+    "scripts/hrefs-check.mjs"
+  ]
+}

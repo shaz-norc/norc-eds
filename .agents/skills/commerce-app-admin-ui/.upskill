@@ -1,0 +1,22 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "commerce-app-admin-ui",
+  "path": "plugins/commerce/app-management/skills/commerce-app-admin-ui",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:22.000Z",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/credit-memo-view-buttons.md",
+    "references/custom-acl.md",
+    "references/grid-columns.md",
+    "references/invoice-view-buttons.md",
+    "references/mass-actions.md",
+    "references/menu.md",
+    "references/native-ui-replaced-pages.md",
+    "references/order-view-buttons.md",
+    "references/rma-view-buttons.md"
+  ]
+}

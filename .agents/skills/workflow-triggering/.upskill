@@ -1,0 +1,20 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "workflow-triggering",
+  "path": "plugins/aem/6.5-lts/skills/aem-workflow/workflow-triggering",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:49.000Z",
+  "files": [
+    "SKILL.md",
+    "references/workflow-foundation/65-lts-guardrails.md",
+    "references/workflow-foundation/README.md",
+    "references/workflow-foundation/api-reference.md",
+    "references/workflow-foundation/architecture-overview.md",
+    "references/workflow-foundation/jcr-paths-reference.md",
+    "references/workflow-foundation/quick-start-guide.md",
+    "references/workflow-triggering/programmatic-api.md",
+    "references/workflow-triggering/triggering-mechanisms.md"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "direct",
+  "path": "plugins/stardust/skills/direct",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:15.000Z",
+  "files": [
+    "CHANGELOG.md",
+    "SKILL.md",
+    "reference/add-variant.md",
+    "reference/cross-site-brand-inputs.md",
+    "reference/direction-format.md",
+    "reference/improvements-list.md",
+    "reference/mode-a-plus.md",
+    "reference/multi-variant.md",
+    "reference/palette-picker.md",
+    "reference/palettes/README.md",
+    "reference/palettes/library.json",
+    "reference/phase-1-tuning-questions.md",
+    "reference/phase-2-divergence-inputs.md",
+    "reference/phase-3-product-md.md",
+    "reference/phase-4-design-authoring.md",
+    "reference/phase-5-summary-report.md",
+    "reference/prep-mode.md"
+  ]
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="44px" height="50px" viewBox="0 0 44 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 19</title>
+    <defs>
+        <polygon id="path-1" points="0 49.7235772 44 49.7235772 44 0 0 0"></polygon>
+    </defs>
+    <g id="-------Homepage" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Group-5-Copy" transform="translate(-1111.000000, -167.000000)">
+            <g id="Group-7" transform="translate(864.942857, 113.000000)">
+                <g id="Group-19" transform="translate(246.057143, 54.000000)">
+                    <polyline id="Stroke-1" stroke="#FFFFFF" stroke-width="2" points="33.2682927 5.36585366 38.9918699 6.89307901 37.4384021 12.5203252"></polyline>
+                    <line x1="5.00813008" y1="26.4715447" x2="38.9918699" y2="6.79674797" id="Stroke-3" stroke="#FFFFFF" stroke-width="2"></line>
+                    <path d="M7.18462399,10.3724207 L7.18462399,10.3724207 C7.18462399,11.7562847 8.31612885,12.8780488 9.71200954,12.8780488 L11.067687,12.8780488 C12.4626808,12.8780488 13.5934959,11.7569685 13.5934959,10.3739837 C13.5934959,8.99099896 12.4626808,7.8699187 11.067687,7.8699187 L9.6802805,7.8699187 C8.28528665,7.8699187 7.15447154,6.74883844 7.15447154,5.36585366 C7.15447154,3.98286888 8.28528665,2.86178862 9.6802805,2.86178862 L11.0924199,2.86178862 C12.4626808,2.86178862 13.5734928,3.96303799 13.5734928,5.3215028" id="Stroke-5" stroke="#FFFFFF" stroke-width="2"></path>
+                    <line x1="10.4060976" y1="15.7398374" x2="10.4060976" y2="12.8780488" id="Stroke-7" stroke="#FFFFFF" stroke-width="2"></line>
+                    <line x1="10.4060976" y1="2.86178862" x2="10.4060976" y2="0" id="Stroke-9" stroke="#FFFFFF" stroke-width="2"></line>
+                    <polyline id="Stroke-11" stroke="#FFFFFF" stroke-width="2" points="31.1219512 42.2113821 31.1219512 17.8861789 36.8455285 17.8861789 36.8455285 42.2113821"></polyline>
+                    <polyline id="Stroke-13" stroke="#FFFFFF" stroke-width="2" points="7.51219512 42.5691057 7.51219512 32.5528455 13.2357724 32.5528455 13.2357724 42.5691057"></polyline>
+                    <polyline id="Stroke-15" stroke="#FFFFFF" stroke-width="2" points="19.3170732 42.5691057 19.3170732 25.398374 25.0406504 25.398374 25.0406504 42.5691057"></polyline>
+                    <mask id="mask-2" fill="white">
+                        <use xlink:href="#path-1"></use>
+                    </mask>
+                    <g id="Clip-18"></g>
+                    <polygon id="Stroke-17" stroke="#FFFFFF" stroke-width="2" mask="url(#mask-2)" points="1.78861789 48.2926829 42.5691057 48.2926829 42.5691057 42.5691057 1.78861789 42.5691057"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

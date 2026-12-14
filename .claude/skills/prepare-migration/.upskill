@@ -1,0 +1,13 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "prepare-migration",
+  "path": "plugins/stardust/skills/prepare-migration",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:13.000Z",
+  "files": [
+    "CHANGELOG.md",
+    "SKILL.md"
+  ]
+}

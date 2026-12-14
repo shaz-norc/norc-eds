@@ -1,0 +1,24 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "app-builder-create-app",
+  "path": "plugins/adobe-for-developers/skills/app-builder-create-app",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:57.000Z",
+  "files": [
+    "CHANGELOG.md",
+    "SKILL.md",
+    "evals/evals.json",
+    "references/app-patterns.md",
+    "references/common-rules.md",
+    "references/surfaces.md",
+    "scripts/dev-log.mjs",
+    "scripts/fixup.mjs",
+    "scripts/init-command.mjs",
+    "scripts/lib/cli-config.mjs",
+    "scripts/lib/redact.mjs",
+    "scripts/lib/run.mjs",
+    "scripts/templates.json"
+  ]
+}

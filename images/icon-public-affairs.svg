@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="43px" height="40px" viewBox="0 0 43 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 8 Copy 2</title>
+    <g id="G4-Misc-:-View-All-Landings" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="View-All-Research" transform="translate(-468.000000, -1281.000000)" stroke="#FFFFFF" stroke-width="2">
+            <g id="Group-19" transform="translate(244.000000, 756.000000)">
+                <g id="Group-9" transform="translate(0.000000, 290.000000)">
+                    <g id="Group-12" transform="translate(0.000000, 181.000000)">
+                        <g id="scale" transform="translate(225.506946, 55.707074)">
+                            <line x1="20.5307372" y1="0" x2="20.5307372" y2="31.7030191" id="Path" stroke-linecap="square"></line>
+                            <line x1="10.9497265" y1="36.6849221" x2="30.1117479" y2="36.6849221" id="Path" stroke-linecap="square"></line>
+                            <line x1="0" y1="16.7573101" x2="14.5996353" y2="16.7573101" id="Path"></line>
+                            <line x1="40.1489971" y1="16.7573101" x2="25.5493618" y2="16.7573101" id="Path"></line>
+                            <path d="M31.0242251,3.62320218 L25.5493618,16.3044098 C25.5493618,20.3062366 28.8178552,23.5508142 32.8491795,23.5508142 C36.8805038,23.5508142 40.1489971,20.3062366 40.1489971,16.3044098 L31.0242251,3.62320218 L9.12477208,3.62320218 L0,16.3044098 C0,20.3062366 3.26849336,23.5508142 7.29981766,23.5508142 C11.331142,23.5508142 14.5996353,20.3062366 14.5996353,16.3044098 L9.12477208,3.62320218" id="Path"></path>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

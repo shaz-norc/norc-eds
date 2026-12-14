@@ -1,0 +1,24 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "commerce-app-migrate",
+  "path": "plugins/commerce/app-migration/skills/commerce-app-migrate",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:20.000Z",
+  "files": [
+    "SKILL.md",
+    "agents/admin-ui-sdk.md",
+    "agents/analyzer.md",
+    "agents/business-config.md",
+    "agents/events.md",
+    "agents/executor.md",
+    "agents/webhooks.md",
+    "evals/evals.json",
+    "references/spectrum-s2-upgrade.md",
+    "shared/migration-warnings.md",
+    "shared/questions.md",
+    "shared/references.md",
+    "shared/schema.md"
+  ]
+}

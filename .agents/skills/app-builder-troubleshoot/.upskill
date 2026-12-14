@@ -1,0 +1,24 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "app-builder-troubleshoot",
+  "path": "plugins/adobe-for-developers/skills/app-builder-troubleshoot",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:56.000Z",
+  "files": [
+    "CHANGELOG.md",
+    "SKILL.md",
+    "evals/evals.json",
+    "references/common-rules.md",
+    "references/playbook.md",
+    "scripts/activations.mjs",
+    "scripts/lib/activation.mjs",
+    "scripts/lib/app-config.mjs",
+    "scripts/lib/redact.mjs",
+    "scripts/lib/report.mjs",
+    "scripts/lib/run.mjs",
+    "scripts/lib/runtime.mjs",
+    "scripts/redact-text.mjs"
+  ]
+}

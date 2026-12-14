@@ -1,0 +1,18 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "optel-interpreter",
+  "path": "plugins/aem/edge-delivery-services-content-ops/skills/optel-interpreter",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:35.000Z",
+  "files": [
+    "CHANGELOG.md",
+    "SKILL.md",
+    "package.json",
+    "references/optel-context.md",
+    "references/rum-distiller.md",
+    "scripts/optel-report.mjs",
+    "scripts/optel-report.test.mjs"
+  ]
+}

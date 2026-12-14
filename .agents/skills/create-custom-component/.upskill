@@ -1,0 +1,27 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "create-custom-component",
+  "path": "plugins/aem/forms/edge-delivery-services/skills/create-custom-component",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:25.000Z",
+  "files": [
+    ".releaserc.json",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "assets/e2e/form-harness.js",
+    "package.json",
+    "references/authoring-field-types.md",
+    "references/custom-form-components.md",
+    "references/form-field-types.md",
+    "references/styling.md",
+    "references/subscribe-api.md",
+    "scripts/create-e2e-test.mjs",
+    "scripts/e2e-layout.mjs",
+    "scripts/preview-component.mjs",
+    "scripts/run-e2e-test.mjs",
+    "scripts/validate-component.mjs",
+    "scripts/validate-registration.js"
+  ]
+}

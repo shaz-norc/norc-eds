@@ -1,0 +1,21 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "workflow-model-design",
+  "path": "plugins/aem/6.5-lts/skills/aem-workflow/workflow-model-design",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:50.000Z",
+  "files": [
+    "SKILL.md",
+    "references/workflow-foundation/65-lts-guardrails.md",
+    "references/workflow-foundation/README.md",
+    "references/workflow-foundation/api-reference.md",
+    "references/workflow-foundation/architecture-overview.md",
+    "references/workflow-foundation/jcr-paths-reference.md",
+    "references/workflow-foundation/quick-start-guide.md",
+    "references/workflow-model-design/model-design-patterns.md",
+    "references/workflow-model-design/model-xml-reference.md",
+    "references/workflow-model-design/step-types-catalog.md"
+  ]
+}

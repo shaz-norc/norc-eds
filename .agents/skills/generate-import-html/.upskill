@@ -1,0 +1,17 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "generate-import-html",
+  "path": "plugins/aem/edge-delivery-services/skills/generate-import-html",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:28.000Z",
+  "files": [
+    ".releaserc.json",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "package.json",
+    "references/metadata-extraction.md",
+    "references/metadata-mapping.md"
+  ]
+}

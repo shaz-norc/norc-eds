@@ -1,0 +1,25 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "catalog-site",
+  "path": "plugins/aem/edge-delivery-services/skills/catalog-site",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:29.000Z",
+  "files": [
+    ".releaserc.json",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "assets/blocks/featured-items/featured-items.css",
+    "assets/blocks/featured-items/featured-items.js",
+    "assets/blocks/item-catalog/filter.js",
+    "assets/blocks/item-catalog/item-catalog.css",
+    "assets/blocks/item-catalog/item-catalog.js",
+    "assets/blocks/item-details/item-details.css",
+    "assets/blocks/item-details/item-details.js",
+    "assets/query.yaml",
+    "assets/scripts/item-details-auto-block.js",
+    "assets/scripts/load-items.js",
+    "package.json"
+  ]
+}

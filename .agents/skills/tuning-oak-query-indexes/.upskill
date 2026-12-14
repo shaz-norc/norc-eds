@@ -1,0 +1,14 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "tuning-oak-query-indexes",
+  "path": "plugins/aem/6.5-lts/skills/tuning-oak-query-indexes",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:49.000Z",
+  "files": [
+    "SKILL.md",
+    "references/ai-agent-indexing-guide.md",
+    "references/extracting-jcr-queries.md"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "remove-deprecated-api",
+  "path": "plugins/aem/cloud-service/skills/code-assessment/remove-deprecated-api",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:41.000Z",
+  "files": [
+    "README.md",
+    "SKILL.md",
+    "recipe.md",
+    "scripts/detect.sh"
+  ]
+}

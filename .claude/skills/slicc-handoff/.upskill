@@ -1,0 +1,16 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "slicc-handoff",
+  "path": "plugins/aem/edge-delivery-services/skills/slicc-handoff",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:27.000Z",
+  "files": [
+    ".releaserc.json",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "package.json",
+    "scripts/slicc-handoff"
+  ]
+}

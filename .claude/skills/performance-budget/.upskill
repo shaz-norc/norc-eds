@@ -1,0 +1,17 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "performance-budget",
+  "path": "plugins/aem/edge-delivery-services-content-ops/skills/performance-budget",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:35.000Z",
+  "files": [
+    "CHANGELOG.md",
+    "SKILL.md",
+    "assets/performance-budget.yml",
+    "package.json",
+    "references/performance-budget-rules.md",
+    "scripts/bytes-before-lcp.jq"
+  ]
+}

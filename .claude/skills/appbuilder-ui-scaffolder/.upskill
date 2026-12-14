@@ -1,0 +1,21 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "appbuilder-ui-scaffolder",
+  "path": "plugins/app-builder/skills/appbuilder-ui-scaffolder",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:22.000Z",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/action-integration.md",
+    "references/aem-extensions.md",
+    "references/checklist.md",
+    "references/debugging.md",
+    "references/routing-patterns.md",
+    "references/shell-integration.md",
+    "references/spectrum-components.md",
+    "references/ui-patterns.md"
+  ]
+}

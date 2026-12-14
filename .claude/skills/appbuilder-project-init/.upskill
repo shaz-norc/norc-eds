@@ -1,0 +1,19 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "appbuilder-project-init",
+  "path": "plugins/app-builder/skills/appbuilder-project-init",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:23.000Z",
+  "files": [
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md",
+    "evals/evals.json",
+    "references/bootstrap.md",
+    "references/debugging.md",
+    "references/templates.md",
+    "scripts/init.sh"
+  ]
+}

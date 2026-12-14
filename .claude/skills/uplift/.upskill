@@ -1,0 +1,19 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "uplift",
+  "path": "plugins/stardust/skills/uplift",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:08.000Z",
+  "files": [
+    "CHANGELOG.md",
+    "SKILL.md",
+    "reference/hard-constraints.md",
+    "reference/outputs-and-summary.md",
+    "reference/phase-2-artifacts.md",
+    "reference/phase-5-prototype.md",
+    "reference/variant-declarations.md",
+    "reference/what-if-candidates.md"
+  ]
+}

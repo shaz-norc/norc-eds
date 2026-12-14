@@ -1,0 +1,14 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "workfront-local-testing",
+  "path": "plugins/app-builder/skills/workfront-local-testing",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:22.000Z",
+  "files": [
+    "CHANGELOG.md",
+    "SKILL.md",
+    "evals/evals.json"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "app-builder-setup",
+  "path": "plugins/adobe-for-developers/skills/app-builder-setup",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:57.000Z",
+  "files": [
+    "CHANGELOG.md",
+    "SKILL.md",
+    "evals/evals.json",
+    "references/common-rules.md",
+    "references/concepts.md",
+    "scripts/config.mjs",
+    "scripts/lib/cli-config.mjs",
+    "scripts/lib/redact.mjs",
+    "scripts/lib/run.mjs",
+    "scripts/login.mjs",
+    "scripts/readiness.mjs",
+    "scripts/runtime-properties.mjs"
+  ]
+}

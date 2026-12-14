@@ -1,0 +1,20 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "app-builder-deploy",
+  "path": "plugins/adobe-for-developers/skills/app-builder-deploy",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:57.000Z",
+  "files": [
+    "CHANGELOG.md",
+    "SKILL.md",
+    "evals/evals.json",
+    "references/common-rules.md",
+    "references/deploy-failures.md",
+    "scripts/app-context.mjs",
+    "scripts/lib/app-config.mjs",
+    "scripts/lib/run.mjs",
+    "scripts/verify-actions.mjs"
+  ]
+}

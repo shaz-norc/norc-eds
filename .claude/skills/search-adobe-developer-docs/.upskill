@@ -1,0 +1,13 @@
+{
+  "kind": "github",
+  "source": "adobe/skills",
+  "skill": "search-adobe-developer-docs",
+  "path": "plugins/adobe-for-developers/skills/search-adobe-developer-docs",
+  "sha": "4c5d7d503bea8010b4d6ecbba5c3170f7c670c04",
+  "version": 1,
+  "installed": "2026-12-14T07:05:55.000Z",
+  "files": [
+    "CHANGELOG.md",
+    "SKILL.md"
+  ]
+}
