@@ -271,3 +271,20 @@ header nav .nav-sections .nav-drop > button[aria-expanded='false'] + ul {
 header nav .nav-tools {
   grid-area: tools;
 }
+
+/* header overlaps a hero on the first section */
+body:has(main > .section:first-child .hero) header {
+  position: absolute;
+  z-index: 3;
+  width: 100%;
+  color: var(--background-color);
+}
+
+body:has(main > .section:first-child .hero) header .nav-wrapper {
+  border-bottom: 1px solid var(--background-color);
+  background-color: transparent;
+}
+
+body:has(main > .section:first-child .hero) header nav[aria-expanded='true'] {
+  background-color: var(--dark-color);
+}

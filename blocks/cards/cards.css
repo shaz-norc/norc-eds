@@ -25,3 +25,115 @@
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
+
+/* default: news cards */
+.cards > ul {
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 32px;
+}
+
+.cards > ul > li {
+  border: 0;
+  background-color: transparent;
+}
+
+.cards .cards-card-body {
+  margin: 20px 0 0;
+}
+
+.cards > ul > li img {
+  aspect-ratio: 16 / 9;
+}
+
+.cards .cards-card-body p {
+  margin: 0;
+  color: var(--muted-color);
+  font-size: var(--body-font-size-s);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.cards .cards-card-body h3 {
+  margin: 8px 0 0;
+  font-family: var(--body-font-family);
+  font-size: var(--heading-font-size-s);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.cards .cards-card-body a:any-link {
+  color: var(--text-color);
+  border-bottom: 2px solid transparent;
+}
+
+.cards .cards-card-body a:hover {
+  border-color: var(--accent-color);
+  text-decoration: none;
+}
+
+/* divisions: orange icon tiles */
+.cards.divisions > ul {
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.cards.divisions > ul > li {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px;
+  background-color: rgb(202 78 10 / 90%);
+  transition: background-color 0.4s;
+}
+
+.cards.divisions > ul > li:hover {
+  background-color: var(--accent-color);
+}
+
+.cards.divisions .cards-card-image {
+  flex: 0 0 48px;
+}
+
+.cards.divisions > ul > li img {
+  width: 48px;
+  height: 48px;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
+.cards.divisions .cards-card-body {
+  margin: 0;
+}
+
+.cards.divisions .cards-card-body p {
+  color: var(--background-color);
+  font-size: var(--heading-font-size-s);
+}
+
+.cards.divisions .cards-card-body a:any-link {
+  color: var(--background-color);
+  border: 0;
+}
+
+/* media mentions: logo and headline */
+.cards.media > ul {
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+.cards.media > ul > li img {
+  width: auto;
+  max-width: 200px;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
+.cards.media .cards-card-body p:first-child {
+  color: var(--text-color);
+  font-size: var(--heading-font-size-s);
+  line-height: 1.4;
+}
+
+.cards.media .cards-card-body p:not(:first-child) {
+  margin-top: 8px;
+}

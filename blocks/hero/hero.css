@@ -5,23 +5,56 @@
 
 .hero {
   position: relative;
-  padding: 40px 24px;
-  min-height: 300px;
-}
-
-.hero h1 {
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
+  background-color: #222;
   color: var(--background-color);
 }
 
-.hero picture {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  object-fit: cover;
+.hero .hero-slide[hidden] {
+  display: none;
+}
+
+.hero .hero-slide {
+  position: relative;
   box-sizing: border-box;
+  padding: calc(var(--nav-height) + 24px) 24px calc(66.667% - 50px);
+  background-color: #222;
+}
+
+.hero .hero-slide > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hero .hero-slide > div > * {
+  max-width: 100%;
+}
+
+/* mobile: 3:2 image anchored to the bottom, fading into the dark top area */
+.hero .hero-slide > div > picture {
+  position: absolute;
+  z-index: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  max-width: none;
+  aspect-ratio: 3 / 2;
+  margin: 0;
+}
+
+.hero .hero-slide > div > picture::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #222 0%, rgb(34 34 34 / 0%) 40%);
+}
+
+.hero .hero-slide > div > :not(picture) {
+  position: relative;
+  z-index: 1;
 }
 
 .hero img {
@@ -30,8 +63,237 @@
   height: 100%;
 }
 
-@media (width >= 900px) {
-  .hero {
-    padding: 40px 32px;
+.hero h1,
+.hero h2 {
+  margin: 0;
+  color: var(--background-color);
+  font-family: var(--heading-font-family);
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.hero h1 a:any-link,
+.hero h2 a:any-link,
+.hero h1 a:hover,
+.hero h2 a:hover {
+  color: var(--background-color);
+  text-decoration: none;
+}
+
+.hero p {
+  margin: 0;
+  color: var(--background-color);
+  font-size: var(--heading-font-size-s);
+  font-weight: 500;
+}
+
+.hero .hero-slide > div > p:not(.button-wrapper) {
+  display: none;
+}
+
+.hero p.button-wrapper {
+  margin-top: 32px;
+}
+
+.hero a.button.primary {
+  border-color: var(--background-color);
+  border-radius: 2.4em;
+  background-color: var(--background-color);
+  color: var(--dark-color);
+  font-weight: 500;
+}
+
+.hero a.button.primary::after {
+  content: '\2192';
+  margin-left: 0.6em;
+}
+
+.hero a.button.primary:hover {
+  border-color: var(--accent-color);
+  background-color: var(--accent-color);
+  color: var(--background-color);
+}
+
+/* mobile: prev / counter / next bar over the image */
+.hero .hero-controls {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  height: 78px;
+  padding: 0 16px;
+  background-color: rgb(53 52 53 / 90%);
+}
+
+.hero .hero-counter {
+  font-size: var(--body-font-size-m);
+  font-weight: 500;
+  color: var(--warm-grey-color);
+}
+
+.hero .hero-prev,
+.hero .hero-next {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  margin: 0;
+  border: 1px solid var(--background-color);
+  border-radius: 50%;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.hero .hero-prev::after,
+.hero .hero-next::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  border-top: 1.5px solid var(--background-color);
+  border-right: 1.5px solid var(--background-color);
+}
+
+.hero .hero-prev::after {
+  transform: translate(-30%, -50%) rotate(-135deg);
+}
+
+.hero .hero-next::after {
+  transform: translate(-70%, -50%) rotate(45deg);
+}
+
+.hero .hero-prev:hover,
+.hero .hero-next:hover {
+  border-color: var(--accent-color);
+}
+
+/* desktop: full-bleed image, tabs along the bottom */
+.hero .hero-tabs {
+  display: none;
+}
+
+@media (width >= 991px) {
+  .hero .hero-slide {
+    display: flex;
+    align-items: center;
+    min-height: 740px;
+    padding: calc(var(--nav-height) + 60px) 32px 200px;
+  }
+
+  .hero .hero-slide > div {
+    display: block;
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0;
+    text-align: left;
+  }
+
+  .hero .hero-slide > div > * {
+    max-width: 55%;
+  }
+
+  .hero .hero-slide > div > picture {
+    top: 0;
+    aspect-ratio: auto;
+  }
+
+  .hero .hero-slide > div > picture::after {
+    background: linear-gradient(90deg, rgb(53 52 53 / 50%) 0%, rgb(53 52 53 / 15%) 60%, rgb(53 52 53 / 0%) 100%);
+  }
+
+  .hero .hero-slide > div > p:not(.button-wrapper) {
+    display: block;
+  }
+
+  .hero h1,
+  .hero h2 {
+    margin: 0.4em 0;
+    font-size: var(--heading-font-size-xxl);
+    line-height: 1.05;
+  }
+
+  .hero .hero-controls {
+    display: none;
+  }
+
+  .hero .hero-tabs {
+    position: absolute;
+    z-index: 2;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: 64px;
+    box-sizing: border-box;
+    padding: 0 max(32px, calc((100% - 1280px) / 2)) 40px;
+    background-color: rgb(53 52 53 / 90%);
+  }
+
+  .hero .hero-tab {
+    display: block;
+    box-sizing: border-box;
+    margin: 0;
+    border: 0;
+    border-top: 3px solid transparent;
+    padding: 24px 0 0;
+    background: none;
+    color: var(--warm-grey-color);
+    font-family: var(--body-font-family);
+    font-size: var(--body-font-size-m);
+    font-weight: 300;
+    line-height: 1.5;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .hero .hero-tab[aria-selected='true'] {
+    border-top-color: var(--background-color);
+    color: var(--background-color);
+  }
+
+  .hero .hero-tab-icon {
+    position: relative;
+    display: block;
+    width: 30px;
+    height: 30px;
+    margin-bottom: 16px;
+    border: 1px solid var(--background-color);
+    border-radius: 50%;
+  }
+
+  .hero .hero-tab-icon::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 7px;
+    height: 7px;
+    border-top: 1.5px solid var(--background-color);
+    border-right: 1.5px solid var(--background-color);
+    transform: translate(-65%, -50%) rotate(45deg);
+  }
+
+  .hero .hero-tab[aria-selected='true'] .hero-tab-icon {
+    border-color: var(--accent-color);
+  }
+
+  .hero .hero-tab[aria-selected='true'] .hero-tab-icon::after {
+    border-color: var(--accent-color);
+    transform: translate(-50%, -25%) rotate(-45deg);
+  }
+
+  .hero .hero-tab-title {
+    display: block;
   }
 }
